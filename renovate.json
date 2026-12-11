@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>brofrong/renovate-config"],
+  "packageRules": [
+    {
+      "description": "Bun is pinned to canary on purpose; don't let Renovate move it",
+      "matchPackageNames": ["bun", "oven/bun"],
+      "enabled": false
+    }
+  ]
+}
